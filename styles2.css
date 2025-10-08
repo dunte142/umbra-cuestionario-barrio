@@ -1,0 +1,220 @@
+/* AMIGO FEMBOY: Estas son las variables de color (tema de la app) */
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --accent:#684427; /* Marrón para el borde */
+  --text:#684427;
+  --muted:#684427;
+  font-family: 'Raleway';
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background-color:#4FA39D;
+  color:var(--text);
+  /* CAMBIO 1: Eliminamos place-items:center para subir el contenido */
+  /* Reemplazamos por flex-direction: column y padding-top */
+  display:flex;
+  flex-direction: column;
+  align-items: center; /* Centra horizontalmente */
+  padding:24px;
+  padding-top: 40px; /* Espacio desde la parte superior */
+  min-height: 100vh; /* Asegura que ocupe toda la altura */
+}
+
+.wrap{
+  text-align:center;
+  width:min(920px,94vw);
+}
+
+.logo{
+  width:180px;
+  height:180px;
+  margin:0 auto 20px auto;
+  display:grid;
+  place-items:center;
+  background-image:url(logo.webp);
+  background-position:center;
+  background-repeat:no-repeat;
+  background-size:contain;
+  padding:18px;
+  ;
+}
+
+/* (D) */
+.pregunta {
+  display: none;
+}
+.pregunta.activa {
+  display: block;
+}
+
+
+
+/* AMIGO FEMBOY: Estilo del título principal */
+.titulo-pregunta {
+  text-align:center;
+  color:var(--text);
+  font-size:36px;
+  margin-top:10px;
+  margin-bottom:40px;
+  font-weight:600;
+}
+
+/* AMIGO FEMBOY: Estilo para los contenedores de botones */
+.opciones {
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+  align-items:center;
+}
+
+/* AMIGO FEMBOY: Estilo de los botones de elección */
+.opcion {
+  width:80%;
+  max-width:400px;
+  padding:18px;
+  background-color:#85993C;
+  color:#684427;
+  border:none;
+  border-radius:10px;
+  font-size:20px;
+  font-family:'Raleway', sans-serif;
+  cursor:pointer;
+  transition:background-color 0.3s, transform 0.2s;
+  border: 2px solid #684427;
+}
+
+
+/* AMIGO FEMBOY: ESTILOS PARA LA VENTANA EMERGENTE (MODAL) - Nuevo Diseño */
+
+.modal-overlay {
+    display: none; 
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    /* CAMBIO: Fondo del modal para que coincida con la imagen de referencia */
+    background-color: #4FA39D; 
+    justify-content: center;
+    align-items: center;
+    /* CAMBIO: Aplicamos un poco de padding al overlay para que el modal no toque los bordes */
+    padding: 20px; 
+}
+
+.modal-content {
+  
+    background-color: transparent; /* Fondo transparente para usar el color del overlay */
+    color: white; /* Color de texto blanco (se ajusta mejor al fondo #4FA39D) */
+    padding: 40px 20px; /* Ajustamos padding para centrar mejor el contenido */
+    border-radius: 0; /* Sin bordes redondeados */
+    max-width: 450px;
+    width: 100%;
+    text-align: center;
+    box-shadow: none; /* Sin sombra */
+    transform: scale(0.9);
+    animation: zoomIn 0.3s forwards;
+}
+
+.modal-logo {
+    /* Estilo para el logo dentro del modal */
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 30px auto;
+    object-fit: contain;
+}
+
+.modal-content .modal-titulo {
+    /* Usamos la clase titulo para el "Nombre del barrio" */
+    color: #0b1220; /* Color oscuro por defecto para el título del botón */
+    font-size: 28px;
+    margin: 0 auto 20px auto;
+    padding: 15px 25px;
+    border-radius: 10px;
+    width: fit-content;
+    font-weight: 700;
+}
+
+/* AMIGO FEMBOY: Clases de color para cada título */
+.modal-content .titulo-artista {
+    color: #925171; /* Un color de la paleta de Artistas (rosado/morado) */
+}
+
+.modal-content .titulo-cocinero {
+    color: #D67858; /* Un color de la paleta de Cocineros (naranja/rojo) */
+}
+
+.modal-content .titulo-deportista {
+    color: #2500f7; /* Un color de la paleta de Deportistas (azul/cian) */
+}
+
+
+.modal-content .modal-subtitulo {
+    /* Texto de "Felicidades eres:" */
+    color: white; /* Texto blanco para este subtítulo */
+    font-size: 18px;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.modal-content p {
+    /* Breve descripción... */
+    color: #684427; /* Color de texto para la descripción */
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 40px;
+    max-width: 350px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.modal-boton {
+    /* El botón verde "dibujate alentando..." */
+    background-color: #85993C; 
+    color: #684427;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s;
+    border: 2px solid #684427;
+}
+
+
+
+@keyframes zoomIn {
+    to {
+        transform: scale(1);
+    }
+}
+
+/* AMIGO FEMBOY: Estilos responsivos para móviles */
+@media (max-width:520px){
+  .titulo-pregunta{font-size:28px;margin-bottom:30px}
+  .opcion{font-size:18px;padding:14px}
+  .modal-content {
+    width: 100%;
+    padding: 20px 10px;
+  }
+  .modal-logo {
+    width: 100px;
+    height: 100px;
+  }
+  .modal-content .modal-titulo {
+    font-size: 24px;
+    padding: 12px 20px;
+  }
+  .modal-content p {
+    font-size: 16px;
+  }
+  .modal-boton{
+    font-size: 16px;
+    padding: 12px 30px;
+  }
+}

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Umbra</title>
+  <link rel="stylesheet" href="styles2.css">
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+</style>
+</head>
+
+<body>
+  <div class="logo" role="img" aria-label="Logotipo"></div>
+
+  <!--
+  <div class="wrap">
+    
+
+    <h2 class="titulo-pregunta">¿Qué harías en tu día libre?</h2>
+
+    <div class="opciones">
+      <button class="opcion" id="btn-artista" data-respuesta="artista">Escuchar musica todo el dia</button>
+      <button class="opcion" id="btn-cocinero" data-respuesta="cocinero">Comer algo rico y mirar una pelicula</button>
+      <button class="opcion" id="btn-deportista" data-respuesta="deportista">Salir a caminar </button>
+    </div>
+  </div>
+  -->
+
+     <!--                    LO QUE AGREGUE (D)                                    -->
+<div class="wrap pregunta" id="pregunta-1">
+  <h2 class="titulo-pregunta">¿Qué palabra te representa mejor?</h2>
+  <div class="opciones">
+    <button class="opcion" data-respuesta="artista">Creatividad</button>
+    <button class="opcion" data-respuesta="cocinero">Calidez</button>
+    <button class="opcion" data-respuesta="deportista">Pasión</button>
+  </div>
+</div>
+
+<div class="wrap pregunta" id="pregunta-2">
+  <h2 class="titulo-pregunta">¿Cuando conocés a alguien nuevo, lo que más te importa es…?</h2>
+  <div class="opciones">
+    <button class="opcion" data-respuesta="artista">Que te inspire o te haga ver las cosas distinto.</button>
+    <button class="opcion" data-respuesta="cocinero">Que haya buena conexión y confianza.</button>
+    <button class="opcion" data-respuesta="deportista">Que sea una persona activa.</button>
+  </div>
+</div>
+
+<div class="wrap pregunta" id="pregunta-3">
+  <h2 class="titulo-pregunta">¿Si tu vida fuera una película, qué tipo de escena te gustaría protagonizar?</h2>
+  <div class="opciones">
+    <button class="opcion" data-respuesta="artista">Una secuencia llena de luces, colores y emociones.</button>
+    <button class="opcion" data-respuesta="cocinero">Una mesa llena de risas y complicidad.</button>
+    <button class="opcion" data-respuesta="deportista">Un momento de triunfo después de mucho esfuerzo.</button>
+  </div>
+</div>
+
+<div class="wrap pregunta" id="pregunta-4">
+  <h2 class="titulo-pregunta">¿Qué tipo de desafío te atrae más?</h2>
+  <div class="opciones">
+    <button class="opcion" data-respuesta="artista">Uno que te permita expresarte y mostrar quién sos.</button>
+    <button class="opcion" data-respuesta="cocinero">Uno que te haga disfrutar el proceso.</button>
+    <button class="opcion" data-respuesta="deportista">Uno que te exija dar lo mejor de vos.</button>
+  </div>
+</div>
+
+
+
+   <!--                   FIN (D)                                   -->
+
+
+
+
+  <div id="modal-artista" class="modal-overlay">
+      <div class="modal-content">
+          <img src="Artistas.png" alt="Logo Artista" class="modal-logo">
+          <p class="modal-subtitulo">Felicidades eres:</p>
+          <h2 class="modal-titulo titulo-artista">Artista</h2>
+          <p>Tu espíritu creativo te llevará a las zonas más inspiradoras de la ciudad. Los habitantes de este barrio aman la cultura, la música y el diseño.</p>
+          <button class="modal-boton" onclick="continuarFlujo('artista')">Dibujate alentando a tu barrio</button>
+      </div>
+  </div>
+
+  <div id="modal-cocinero" class="modal-overlay">
+      <div class="modal-content">
+          <img src="Cocineros.png" alt="Logo Cocinero" class="modal-logo">
+          <p class="modal-subtitulo">Felicidades eres:</p>
+          <h2 class="modal-titulo titulo-cocinero">Cocinero</h2>
+          <p>Tu pasión por la gastronomía te guiará a los mercados y restaurantes más vibrantes. Sus vecinos son conocidos por ser sociables, fiesteros y muy buenos anfitriones.</p>
+          <button class="modal-boton" onclick="continuarFlujo('cocinero')">Dibujate alentando a tu barrio</button>
+      </div>
+  </div>
+
+  <div id="modal-deportista" class="modal-overlay">
+      <div class="modal-content">
+          <img src="Deportistas.png" alt="Logo Deportista" class="modal-logo">
+          <p class="modal-subtitulo">Felicidades eres:</p>
+          <h2 class="modal-titulo titulo-deportista">Deportista</h2>
+          <p>Tu energía y disciplina te llevarán a explorar parques y espacios al aire libre. Sus habitantes son activos, saludables y tienen un alto sentido de la comunidad.</p>
+          <button class="modal-boton" onclick="continuarFlujo('deportista')">Dibujate alentando a tu barrio</button>
+      </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
